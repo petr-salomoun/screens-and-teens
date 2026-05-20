@@ -2,6 +2,8 @@
 
 **Shall we ban gaming or social media?**
 
+> **Read the full illustrated analysis with all figures:** [petr-salomoun.github.io/posts/2026/05/20/screens-and-teens/](https://petr-salomoun.github.io/posts/2026/05/20/screens-and-teens/)
+
 ---
 
 ## Executive Summary
