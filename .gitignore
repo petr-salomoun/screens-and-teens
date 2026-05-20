@@ -1,0 +1,19 @@
+# Data files (not distributed - see DEVELOPMENT.md for acquisition)
+data/
+*.parquet
+*.dat
+*.zip
+*.sas
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs that can be regenerated
+analysis/outputs/
